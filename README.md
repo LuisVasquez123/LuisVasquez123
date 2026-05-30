@@ -7,39 +7,47 @@ My interests lie at the intersection of:
 - 🔍 Machine Learning
 - 🧠 Neuro-Symbolic AI
 - 📊 Graph Neural Networks
-- 📚 Knowledge Representation & Reasoning
-- 🤖 Mechatronics
+- 📚 Symbolic Reasoning
+- 💬 Natural Language Processing
+- 🎮 Reinforcement Learning
+- 🤖 Robotics, microcontrollers
 
 ---
 
 ## 🔬 Current Research
 
 ### Master's Thesis
-Investigating homophily estimation under label scarcity and its relationship to the performance of Graph Neural Networks for semi-supervised node classification.
+Investigating homophily estimation under label scarcity and its relationship to the performance of Graph Neural Networks and Multi-Layer Perceptrons for semi-supervised node classification.
 
-### Research Interests
+### Research Projects
 
-- Neuro-Symbolic AI
-- Probabilistic Machine Learning
-- Graph Representation Learning
-- Explainable AI
-- Knowledge Graphs
+- **Institute of Software Engineering and Artificial Intelligence**, TU Graz 
+
+### Academic Projects 
+
+- Logic-Based Knowledge Representation
+- Human-AI Interaction
+- Deep Learning
+- Natural Language Processing
+- Network Science
+- Computational Modelling of Social Systems
 
 ---
 
 ## 🛠 Tech & Tools
 
 ### Languages
-Python • Java • C++ • SQL
+Python • R • SQL • C • C# • MATLAB & Simulink • HTML • CSS • JavaScript • Wolfram Mathematica • Assembly Language (PIC, x86)
+
 
 ### Machine Learning
-PyTorch • PyTorch Geometric • scikit-learn • NumPy • SciPy • pandas
+PyTorch • PyTorch Geometric • scikit-learn • NumPy • SciPy • Pandas • NetworkX • Stable-baselines 3 • Hugging Face
 
 ### Knowledge Representation & Reasoning
-OWL • Protégé • TPTP • Lean • Vampire
+Answer Set Programming • SAT • Minizinc • Vampire • Protégé • OWL
 
 ### Tools
-Git • Linux • Docker • NetworkX
+Git • Linux • Docker
 
 ---
 
@@ -55,5 +63,5 @@ National Autonomous University of Mexico (UNAM)
 
 ## 📫 Contact
 
-- LinkedIn: ...
-- Email: ...
+- LinkedIn: [luis-enrique-vasquez-prado/](https://www.linkedin.com/in/luis-enrique-vasquez-prado/)
+- Email: lvasquezprado@student.tugraz.at
